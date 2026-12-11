@@ -8,6 +8,8 @@ sites:
     url: https://app.agento.au
   - name: API
     url: https://api.agento.au/api/health
+  - name: Models
+    url: $MODELS_READY_URL
 
 status-website:
   cname: status.agento.au
@@ -23,7 +25,7 @@ status-website:
   customHeadHtml: '<script src="/incident-cache.js"></script>'
   name: Agento Status
   introTitle: "Agento service status"
-  introMessage: Live availability and response times for the Agento website, platform and API. Checked automatically every five minutes.
+  introMessage: Live availability and response times for the Agento website, platform, API and models. Checked automatically every five minutes.
   navbar:
     - title: Status
       href: /
