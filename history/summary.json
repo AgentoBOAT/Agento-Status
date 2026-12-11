@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 382,
-    "timeDay": 316,
-    "timeWeek": 355,
-    "timeMonth": 382,
-    "timeYear": 382,
+    "time": 385,
+    "timeDay": 360,
+    "timeWeek": 365,
+    "timeMonth": 385,
+    "timeYear": 385,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 409,
-    "timeDay": 326,
+    "time": 406,
+    "timeDay": 333,
     "timeWeek": 344,
-    "timeMonth": 409,
-    "timeYear": 409,
+    "timeMonth": 406,
+    "timeYear": 406,
     "dailyMinutesDown": {}
   },
   {
@@ -46,31 +46,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 652,
-    "timeDay": 672,
-    "timeWeek": 644,
-    "timeMonth": 652,
-    "timeYear": 652,
+    "time": 651,
+    "timeDay": 660,
+    "timeWeek": 643,
+    "timeMonth": 651,
+    "timeYear": 651,
     "dailyMinutesDown": {}
-  },
-  {
-    "name": "Models",
-    "url": "$MODELS_READY_URL",
-    "icon": "https://icons.duckduckgo.com/ip3/null.ico",
-    "slug": "models",
-    "status": "up",
-    "uptime": "4.76%",
-    "uptimeDay": "4.76%",
-    "uptimeWeek": "4.76%",
-    "uptimeMonth": "4.76%",
-    "uptimeYear": "4.76%",
-    "time": 876,
-    "timeDay": 876,
-    "timeWeek": 876,
-    "timeMonth": 876,
-    "timeYear": 876,
-    "dailyMinutesDown": {
-      "2026-12-11": 6
-    }
   }
 ]
