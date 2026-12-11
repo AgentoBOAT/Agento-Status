@@ -58,19 +58,19 @@
     "url": "$MODELS_READY_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "models",
-    "status": "down",
-    "uptime": "51.87%",
-    "uptimeDay": "51.87%",
-    "uptimeWeek": "51.87%",
-    "uptimeMonth": "51.87%",
-    "uptimeYear": "51.87%",
-    "time": 0,
-    "timeDay": 0,
-    "timeWeek": 0,
-    "timeMonth": 0,
-    "timeYear": 0,
+    "status": "up",
+    "uptime": "4.76%",
+    "uptimeDay": "4.76%",
+    "uptimeWeek": "4.76%",
+    "uptimeMonth": "4.76%",
+    "uptimeYear": "4.76%",
+    "time": 876,
+    "timeDay": 876,
+    "timeWeek": 876,
+    "timeMonth": 876,
+    "timeYear": 876,
     "dailyMinutesDown": {
-      "2026-12-11": 0
+      "2026-12-11": 6
     }
   }
 ]
