@@ -4,19 +4,19 @@
     "url": "https://www.agento.au",
     "icon": "https://icons.duckduckgo.com/ip3/www.agento.au.ico",
     "slug": "website",
-    "status": "down",
-    "uptime": "99.97%",
-    "uptimeDay": "99.08%",
-    "uptimeWeek": "99.87%",
-    "uptimeMonth": "99.97%",
-    "uptimeYear": "99.97%",
-    "time": 373,
-    "timeDay": 437,
-    "timeWeek": 417,
-    "timeMonth": 362,
-    "timeYear": 373,
+    "status": "up",
+    "uptime": "99.87%",
+    "uptimeDay": "95.77%",
+    "uptimeWeek": "99.40%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "99.87%",
+    "time": 379,
+    "timeDay": 500,
+    "timeWeek": 440,
+    "timeMonth": 370,
+    "timeYear": 379,
     "dailyMinutesDown": {
-      "2026-12-25": 13
+      "2026-12-25": 61
     }
   },
   {
@@ -43,16 +43,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.agento.au.ico",
     "slug": "api",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.89%",
+    "uptimeDay": "96.66%",
+    "uptimeWeek": "99.52%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "99.89%",
     "time": 647,
     "timeDay": 1045,
     "timeWeek": 652,
     "timeMonth": 649,
     "timeYear": 647,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-25": 48
+    }
   }
 ]
