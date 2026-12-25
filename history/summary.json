@@ -5,18 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.agento.au.ico",
     "slug": "website",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "uptime": "99.97%",
+    "uptimeDay": "99.08%",
+    "uptimeWeek": "99.87%",
+    "uptimeMonth": "99.97%",
+    "uptimeYear": "99.97%",
     "time": 373,
     "timeDay": 437,
     "timeWeek": 417,
     "timeMonth": 362,
     "timeYear": 373,
     "dailyMinutesDown": {
-      "2026-12-25": 0
+      "2026-12-25": 13
     }
   },
   {
@@ -42,7 +42,7 @@
     "url": "https://api.agento.au/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.agento.au.ico",
     "slug": "api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
