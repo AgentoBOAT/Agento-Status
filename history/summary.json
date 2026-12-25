@@ -42,19 +42,19 @@
     "url": "https://api.agento.au/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.agento.au.ico",
     "slug": "api",
-    "status": "down",
-    "uptime": "99.89%",
-    "uptimeDay": "96.66%",
-    "uptimeWeek": "99.52%",
-    "uptimeMonth": "99.89%",
-    "uptimeYear": "99.89%",
-    "time": 647,
-    "timeDay": 1045,
-    "timeWeek": 652,
-    "timeMonth": 649,
-    "timeYear": 647,
+    "status": "up",
+    "uptime": "99.86%",
+    "uptimeDay": "95.48%",
+    "uptimeWeek": "99.35%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "99.86%",
+    "time": 646,
+    "timeDay": 820,
+    "timeWeek": 645,
+    "timeMonth": 647,
+    "timeYear": 646,
     "dailyMinutesDown": {
-      "2026-12-25": 48
+      "2026-12-25": 65
     }
   }
 ]
